@@ -48,6 +48,12 @@ export const advisors: Person[] = [
     linkedin: "https://www.linkedin.com/in/charalampos-patrikakis/",
     scholar: "https://scholar.google.com/citations?user=sxSAHroAAAAJ&hl=el",
   },
+  {
+    name: "Antonios-Periklis Michalopoulos",
+    role: "PhD Candidate, CoNSeRT Researcher",
+    linkedin: "https://www.linkedin.com/in/antonios-periklis-michalopoulos/",
+    scholar: "https://scholar.google.com/citations?user=FkyF46EAAAAJ&hl=en",
+  },
 ];
 
 export const mentors: Person[] = [
