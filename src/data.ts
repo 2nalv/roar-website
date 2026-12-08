@@ -45,7 +45,7 @@ export const advisors: Person[] = [
   {
     name: "Charalampos Patrikakis",
     role: "Faculty Supervisor & CoNSeRT Director",
-    linkedin: "https://www.linkedin.com/in/charalampos-patrikakis/",
+    linkedin: "https://www.linkedin.com/in/charalampos-patrikakis-9a52855/",
     scholar: "https://scholar.google.com/citations?user=sxSAHroAAAAJ&hl=el",
   },
   {
