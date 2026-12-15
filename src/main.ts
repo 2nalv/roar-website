@@ -29,8 +29,17 @@ const SOCIAL_LABELS = [
 
 function personCard(person: Person): HTMLElement {
   const card = el("article", "card");
+  const avatar = el("div", "avatar", person.name.charAt(0));
+  if (person.photo) {
+    const img = el("img");
+    img.src = person.photo;
+    img.alt = person.name;
+    // Missing photo file: keep the initial letter instead.
+    img.onload = () => avatar.replaceChildren(img);
+    img.onerror = () => img.remove();
+  }
   card.append(
-    el("div", "avatar", person.name.charAt(0)),
+    avatar,
     el("h3", undefined, person.name),
     el("p", undefined, person.role),
   );
