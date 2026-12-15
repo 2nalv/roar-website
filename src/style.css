@@ -278,6 +278,13 @@ a.logo-card:hover {
   color: #b5bfbb;
   font-size: 2rem;
   font-weight: 700;
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* LinkedIn / GitHub / Scholar buttons inside a person card */
