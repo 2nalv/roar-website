@@ -7,6 +7,7 @@ export interface Person {
   linkedin?: string;
   github?: string;
   scholar?: string; // Google Scholar
+  photo?: string; // file inside public/people/, written as "people/name.jpg" (no leading slash)
 }
 
 export interface Partner {
