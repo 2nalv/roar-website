@@ -61,6 +61,7 @@ export const mentors: Person[] = [
   {
     name: "Grigoris Nikolaou",
     role: "Mentor",
+    photo: "people/gnik.png".
     linkedin: "https://www.linkedin.com/in/gnikolaou/",
     scholar: "https://scholar.google.com/citations?user=Sergv50AAAAJ&hl=en",
   },
